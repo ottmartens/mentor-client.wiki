@@ -3,10 +3,15 @@ Our application is meant for 1st year students to find more experienced mentors 
 This app allows you to:
 
 -) Create a student or a mentor profile
+
 -) Mentors can group up with another mentor to create a mentor group.
+
 -) Mentees can find the most suitable mentor group among the available.
+
 -) Mentorgroup can log their activities, including uploading pictures.
+
 -) Lets the supervisor monitor the groups activities.
+
 -) Lets the supervisor communicate with their mentorgroup through an email interface
 
 Made using: golang, react.
