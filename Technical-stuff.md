@@ -1,5 +1,7 @@
 Here is all of our technical stuff used during our development. If you are not interested in seeing lots of numbers and long nonsensical words, leave now. You have been warned. Anyway.
 
+This page is still being updated.
+
 
 
 Requirements:
