@@ -17,7 +17,11 @@ Requirements:
 
 5) As a mentor, I can create and register my own personal account, so I can form mentor groups and start mentoring students.
 
-6) As a mentor, 
+6) As a mentor, I can team up with other mentors to form a mentor group, so mentees can find my group and join my mentoring
+
+7) As a mentor, I can note and record all activities I have undertaken with my group, so I can keep track of the mentoring plan and also show the progress to the supervisor.
+
+8) As a mentor, I can 
 
 
 Non-functional requirements:
