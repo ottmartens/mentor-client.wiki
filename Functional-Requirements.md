@@ -15,4 +15,36 @@ List of our Functional requirements, that we use.
 
 6. Mentees should be able to apply to join formed and approved mentor groups when their profile is confirmed.
 
-7. 
+7. Mentees shall see a list of available mentor groups to join when their profile has been confirmed.
+
+8. Working group shall be the one who confirms mentees' and mentors' registrations.
+
+9. Mentees, when they haven't been approved into a mentor group yet, shall be able to apply to multiple different available mentor groups at once.
+
+10. Mentors shall see a list of mentor groups that need a second mentor, when they aren't in a group already.
+
+11. Mentors in a group shall see a list of mentees who have applied to join that group.
+
+12. Mentors in a group shall be able to accept applications to join that mentor group.
+
+13. Each mentorgroup shall have their own page, where they can check on their activities, post pictures and communicate with their group.
+
+13.2. Activities are described with the following: Name, points, pictures, participants, date.
+
+14. The mentorgroup page contains a gallery of pictures uploaded and past, present and future activities.
+
+15. Mentors and mentees in a group shall be able to add pictures of their activities to the group page.
+
+15. Working group shall be able to add and remove activities from a mentorgroups page.
+
+16. Mentors can mark activities done on their group page and also mark the participants of a certain activity.
+
+17. Mentors can also add custom activities by themselves, which may not come from the working group.
+
+17.2. Working group can add the point sum on custom activities, that they didn't add.
+
+18. Working group shall be able to see a list of all mentor groups on their landing page.
+
+19. There shall be 3 different periods of time: formation of mentor groups, mentees joining groups, group activities.
+
+20. Working group shall be able to modify the dates and durations of the periods in REG 19.
