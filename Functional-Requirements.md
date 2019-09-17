@@ -1,18 +1,18 @@
 List of our Functional requirements, that we use.
 
 
-1) As a first-year student, I can create and register my own personal account, so I can join mentor groups and take part in group activities.
+1. Mentors, mentees and working group should be able to register their own account.
 
-2) As a first-year student, I can search for mentor groups by location and type, so I can join the groups that are near me and fit my interests.
+1.2. Mentors, mentees and working group should have different accounts with different rights and options.
 
-3) As a first-year student, I can join mentor groups, so I can start participating in group activites.
+2. Mentors and mentees should first have to fill out their profile before being allowed to join mentor groups.
 
-4) As a first-year student, I can see logged and upcoming group activities, so I can always check what is coming next for my group and what the mentor thought about our activites.
+3. Mentors' and mentees' profiles should be reviewed by the working group to confirm the accounts ownership.
 
-5) As a mentor, I can create and register my own personal account, so I can form mentor groups and start mentoring students.
+4. The system shall lead all actors through the registration process and show them what they must do next.
 
-6) As a mentor, I can team up with other mentors to form a mentor group, so mentees can find my group and join my mentoring
+5. A mentor should be able to form a mentor group with another mentor.
 
-7) As a mentor, I can note and record all activities I have undertaken with my group, so I can keep track of the mentoring plan and also show the progress to the supervisor.
+6. Mentees should be able to apply to join formed and approved mentor groups when their profile is confirmed.
 
-8) As a mentor, I can 
+7. 
