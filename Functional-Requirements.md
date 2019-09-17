@@ -1,10 +1,4 @@
-Here is all of our technical stuff used during our development. If you are not interested in seeing lots of numbers and long nonsensical words, leave now. You have been warned. Anyway.
-
-This page is still being updated.
-
-
-
-Requirements:
+List of our Functional requirements, that we use.
 
 
 1) As a first-year student, I can create and register my own personal account, so I can join mentor groups and take part in group activities.
@@ -22,9 +16,3 @@ Requirements:
 7) As a mentor, I can note and record all activities I have undertaken with my group, so I can keep track of the mentoring plan and also show the progress to the supervisor.
 
 8) As a mentor, I can 
-
-
-Non-functional requirements:
-
-
-Use cases:
