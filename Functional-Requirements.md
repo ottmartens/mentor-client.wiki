@@ -35,16 +35,16 @@ List of our Functional requirements, that we use.
 
 15. Mentors and mentees in a group shall be able to add pictures of their activities to the group page.
 
-15. Working group shall be able to add and remove activities from a mentorgroups page.
+16. Working group shall be able to add and remove activities from a mentorgroups page.
 
-16. Mentors can mark activities done on their group page and also mark the participants of a certain activity.
+17. Mentors can mark activities done on their group page and also mark the participants of a certain activity.
 
-17. Mentors can also add custom activities by themselves, which may not come from the working group.
+18. Mentors can also add custom activities by themselves, which may not come from the working group.
 
-17.2. Working group can add the point sum on custom activities, that they didn't add.
+18.2. Working group can add the point sum on custom activities, that they didn't add.
 
-18. Working group shall be able to see a list of all mentor groups on their landing page.
+19. Working group shall be able to see a list of all mentor groups on their landing page.
 
-19. There shall be 3 different periods of time: formation of mentor groups, mentees joining groups, group activities.
+20. There shall be 3 different periods of time: formation of mentor groups, mentees joining groups, group activities.
 
-20. Working group shall be able to modify the dates and durations of the periods in REG 19.
+21. Working group shall be able to modify the dates and durations of the periods in REG 20.
