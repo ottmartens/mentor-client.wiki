@@ -25,7 +25,7 @@ List of our Functional requirements, that we use.
 
 11. Mentors in a group shall see a list of mentees who have applied to join that group.
 
-12. Mentors in a group shall be able to accept applications to join that mentor group.
+12. Mentors in a group shall be able to accept mentees' applications to join that mentor group.
 
 13. Each mentorgroup shall have their own page, where they can check on their activities, post pictures and communicate with their group.
 
