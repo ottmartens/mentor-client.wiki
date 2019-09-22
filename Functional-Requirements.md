@@ -20,7 +20,7 @@ List of our Functional requirements, that we use.
 
 7. Mentees shall see a list of available mentor groups to join when their profile has been confirmed.
 
-https://imgur.com/oXFrNia
+https://imgur.com/oXFrNia   |  [Issue](https://github.com/ottmartens/mentor-client/issues/6)
 
 8. Working group shall be the one who confirms mentees' and mentors' registrations.
 
