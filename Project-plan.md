@@ -5,6 +5,7 @@
 * Silver - Full-stack Wizard - Mostly back end but helping with some front end aswell if needed.
 
 **Communication means:**
+
 We communicate mainly through facebook and schedule meetings when we have questions or need feedback.
 
 **Work process:**
