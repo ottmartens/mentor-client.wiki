@@ -15,7 +15,7 @@ We are going to create mock-ups. Using Invision we plan to show the whole flow t
 
 * How do you determine that the customer is accepting your solution proposal?
 
-We schedule a meeting with and make changes to our solution till the customer accepts it.
+We developed the flowcharts together with the client and planned the first steps together. We plan to make a presentation of the mock ups when they are ready.
 
 * How you are internally going to build the accepted solution?
 
