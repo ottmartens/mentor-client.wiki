@@ -20,6 +20,8 @@ List of our Functional requirements, that we use.
 
 7. Mentees shall see a list of available mentor groups to join when their profile has been confirmed.
 
+https://imgur.com/oXFrNia
+
 8. Working group shall be the one who confirms mentees' and mentors' registrations.
 
 9. Mentees, when they haven't been approved into a mentor group yet, shall be able to apply to multiple different available mentor groups at once.
@@ -33,6 +35,8 @@ List of our Functional requirements, that we use.
 # 3. Mentorgroup activities
 
 13. Each mentorgroup shall have their own page, where they can check on their activities, post pictures and communicate with their group.
+
+https://imgur.com/Qe9ybck
 
 13.2. Activities are described with the following: Name, points, pictures, participants, date.
 
