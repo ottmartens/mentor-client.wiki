@@ -36,7 +36,7 @@ https://imgur.com/oXFrNia   |  [Issue](https://github.com/ottmartens/mentor-clie
 
 13. Each mentorgroup shall have their own page, where they can check on their activities, post pictures and communicate with their group.
 
-https://imgur.com/Qe9ybck
+https://imgur.com/Qe9ybck   |   [Issue](https://github.com/ottmartens/mentor-client/issues/19)
 
 13.2. Activities are described with the following: Name, points, pictures, participants, date.
 
