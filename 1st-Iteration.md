@@ -1,7 +1,9 @@
 We had a 1,5 hour meeting with our client. During the meeting we found out exactly what the client needs and also drew two flow diagrams describing the flow of different users. 
 
-[1. Functional requirements](https://github.com/ottmartens/mentor-client/wiki/Functional-Requirements)
-[2. Non-functional requirements](https://github.com/ottmartens/mentor-client/wiki/Non-Functional-Requirements)
+1. [Functional requirements](https://github.com/ottmartens/mentor-client/wiki/Functional-Requirements)
+2. [Non-functional requirements](https://github.com/ottmartens/mentor-client/wiki/Non-Functional-Requirements)
+3. Project vision
+4. Project plan
 
 
 ![chart 1](https://trello-attachments.s3.amazonaws.com/5d77d7394a060c410fb97720/5d7e34b37732a38cedbd2ea9/4128x3096/4f10b25b7622c0673796fe65ba8448f0/20190910_193022.jpg)
