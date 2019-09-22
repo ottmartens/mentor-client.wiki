@@ -1,5 +1,6 @@
 List of our Functional requirements, that we use.
 
+# 1. Registration
 
 1. Mentors, mentees and working group should be able to register their own account.
 
@@ -10,6 +11,8 @@ List of our Functional requirements, that we use.
 3. Mentors' and mentees' profiles should be reviewed by the working group to confirm the accounts ownership.
 
 4. The system shall lead all actors through the registration process and show them what they must do next.
+
+# 2. Forming mentorgroups
 
 5. A mentor should be able to form a mentor group with another mentor.
 
@@ -27,6 +30,8 @@ List of our Functional requirements, that we use.
 
 12. Mentors in a group shall be able to accept mentees' applications to join that mentor group.
 
+# 3. Mentorgroup activities
+
 13. Each mentorgroup shall have their own page, where they can check on their activities, post pictures and communicate with their group.
 
 13.2. Activities are described with the following: Name, points, pictures, participants, date.
@@ -42,6 +47,8 @@ List of our Functional requirements, that we use.
 18. Mentors can also add custom activities by themselves, which may not come from the working group.
 
 18.2. Working group can add the point sum on custom activities, that they didn't add.
+
+# Administrative
 
 19. Working group shall be able to see a list of all mentor groups on their landing page.
 
