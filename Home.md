@@ -4,4 +4,4 @@ Our team of four: Silver Laius, Ott-Kaarel Martens, Eleriin Rein and Markus-Oliv
 
 This is the project for our university course: "Software project".
 
-[About our app.](https://github.com/ottmartens/mentor-client/wiki/About-our-app)
+[Our board](https://github.com/ottmartens/mentor-client/projects/1)
