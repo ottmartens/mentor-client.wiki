@@ -2,7 +2,7 @@ We had a 1,5 hour meeting with our client. During the meeting we found out exact
 
 1. [Functional requirements](https://github.com/ottmartens/mentor-client/wiki/Functional-Requirements)
 2. [Non-functional requirements](https://github.com/ottmartens/mentor-client/wiki/Non-Functional-Requirements)
-3. Project vision
+3. [Project vision](https://github.com/ottmartens/mentor-client/wiki/Project-vision)
 4. Project plan
 
 
