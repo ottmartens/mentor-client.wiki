@@ -11,3 +11,5 @@ Non-Funtioncal Requirements
 5. The app should be responsive to screen size.
 
 6. The webpage should load fully in 5 seconds on all popular web browsers(firefox, chrome, edge, safari).
+
+7. The project is made using golang backend, react frontend.
