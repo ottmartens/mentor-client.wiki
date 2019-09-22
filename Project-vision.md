@@ -16,3 +16,4 @@ The system will allow the users to:
 * choose activities from the premade activities list, 
 * add pictures of themselves doing the activities, 
 * cross out those activities from a list and receive points for them,
+* Also different administrative actions like opening and closing registrations, managing groups etc for the admins.
