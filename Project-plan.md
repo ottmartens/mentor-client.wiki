@@ -1,8 +1,8 @@
 **Roles in project:**
-Ott-Kaarel - Full-stack Wizard - Mostly back end but helping with some front end aswell if needed.
-Eleriin - Frontend Sorcerer - responsible for front end design and development.
-Markus-Oliver - Frontend Sorcerer - responsible for front end design and development. Also responsible for assigning issuses.
-Silver - Full-stack Wizard - Mostly back end but helping with some front end aswell if needed.
+* Ott-Kaarel - Full-stack Wizard - Mostly back end but helping with some front end aswell if needed.
+* Eleriin - Frontend Sorcerer - responsible for front end design and development.
+* Markus-Oliver - Frontend Sorcerer - responsible for front end design and development. Also responsible for assigning issuses.
+* Silver - Full-stack Wizard - Mostly back end but helping with some front end aswell if needed.
 
 **Communication means: **
 We communicate mainly through facebook and schedule meetings when we have questions or need feedback.
