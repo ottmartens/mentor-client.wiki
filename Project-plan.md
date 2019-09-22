@@ -40,6 +40,9 @@ The tasks in the second iteration are defined at the proper level of granularity
 ## Scope
 
 1st iteration: Define project scope, create plan, assign roles, cd/ci
-2nd iteration: create mockups, implement registration and login feature.
+
+2nd iteration: create mockups, implement registration and login feature
+
 3rd iteration: create activities and related views
+
 4th iteration: add the point system, polish up the app
