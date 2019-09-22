@@ -10,22 +10,28 @@ We communicate mainly through facebook and schedule meetings when we have questi
 
 **Work process:**
 * How and using what materials the customer is going to understand what you are going to build? 
-We are going to create mock-ups. Using Invision we plan to show the whole flow to the client at a meeting and also explain the steps.
+
+- We are going to create mock-ups. Using Invision we plan to show the whole flow to the client at a meeting and also explain the steps.
 
 * How do you determine that the customer is accepting your solution proposal?
-We schedule a meeting with and make changes to our solution till the customer accepts it.
+
+- We schedule a meeting with and make changes to our solution till the customer accepts it.
 
 * How you are internally going to build the accepted solution?
-Markus-Oliver assigns the issues and the person who it is issued to implements it. Test will be written to our CI pipeline when we have a mvp working. We will review each others code and give feedback.
+
+- Markus-Oliver assigns the issues and the person who it is issued to implements it. Test will be written to our CI pipeline when we have a mvp working. We will review each others code and give feedback.
 
 * When do you consider something ready to be published to the customer for review?
-When we have a minimal viable product to show the new feature we are developing.
+
+- When we have a minimal viable product to show the new feature we are developing.
 
 * How do you gather feedback from the customer and/or end users?
-By opening the page to a limited group for testing and letting them fill a feedback form.
+
+- By opening the page to a limited group for testing and letting them fill a feedback form.
 
 * What is the definition of DONE on a task?
-The code is works, is refactored and tested
+
+- The code is works, is refactored and tested
 
 Scope. You have created the list of all tasks you currently foresee need to be delivered in order to complete the project. Tasks are planned into iterations or given priorities, assigned to person responsible and contain initial estimation about the amount of work involved. The descriptions of the tasks in the project plan is understandable.
 At least tasks deliverable during the second iterations must be detailed in project plan. Further iterations might not be clear enough to break them down to tasks according to your current knowledge about requirements.
