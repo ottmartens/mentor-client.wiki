@@ -8,5 +8,8 @@ This is the project for our university course: "Software project".
 
 #### [Our board](https://github.com/ottmartens/mentor-client/projects/1)
 
+#### [Mobile mockup](https://projects.invisionapp.com/d/main#/projects/prototypes/18473325)
+#### [Desktop mockup](https://projects.invisionapp.com/d/main#/projects/prototypes/18620795)
+
 
 [About this project](https://github.com/ottmartens/mentor-client/wiki/About-our-app)
