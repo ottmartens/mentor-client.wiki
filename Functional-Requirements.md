@@ -12,17 +12,17 @@ List of our Functional requirements, that we use.
 
 4. The system shall lead all actors through the registration process and show them what they must do next.
 
+5. Working group shall be the one who confirms mentees' and mentors' registrations.
+
 # 2. Forming mentorgroups
 
-5. A mentor should be able to form a mentor group with another mentor.
+6. A mentor should be able to form a mentor group with another mentor.
 
-6. Mentees should be able to apply to join formed and approved mentor groups when their profile is confirmed.
+7. Mentees should be able to apply to join formed and approved mentor groups when their profile is confirmed.
 
-7. Mentees shall see a list of available mentor groups to join when their profile has been confirmed.
+8. Mentees shall see a list of available mentor groups to join when their profile has been confirmed.
 
 https://imgur.com/oXFrNia   |  [Issue](https://github.com/ottmartens/mentor-client/issues/6)
-
-8. Working group shall be the one who confirms mentees' and mentors' registrations.
 
 9. Mentees, when they haven't been approved into a mentor group yet, shall be able to apply to multiple different available mentor groups at once.
 
