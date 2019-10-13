@@ -59,7 +59,7 @@ https://imgur.com/Qe9ybck   |   [Issue](https://github.com/ottmartens/mentor-cli
 
 21.	The working group shall be able to approve or decline the activities completed by mentor groups.
 
-#Administrative
+# Administrative
 
 22.	The working group shall be able to see a list of all mentor groups on their landing page.
 
