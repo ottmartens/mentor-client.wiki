@@ -11,12 +11,14 @@ Mentor/mentee
 Filling out their profile so they could create/apply to be in a mentor group.
 
 ### Participating actors
-System
+System, members of the working group
 
 ### Preconditions
 The system provides an interface for entering information to the initiating actors’ profile.
 
 There is a profile already registered for the initiating actor.
+
+A member of the working group has verified the initiating actor's profile.
 
 ### Postconditions
 The data of the profile is stored in a database.
