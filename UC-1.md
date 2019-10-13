@@ -5,7 +5,7 @@
 [UC-2](https://github.com/ottmartens/mentor-client/wiki/UC-2) | [UC-3](https://github.com/ottmartens/mentor-client/wiki/UC-3) | [UC-4](https://github.com/ottmartens/mentor-client/wiki/UC-4) | [UC-5](https://github.com/ottmartens/mentor-client/wiki/UC-5)
 
 ### Related issues
-[#7](../issues/7)[#8](../issues/8)[#11](../issues/11)[#13](../issues/13)[#14](../issues/14)[#15](../issues/15)
+[#7](../issues/7) [#8](../issues/8) [#11](../issues/11) [#13](../issues/13) [#14](../issues/14) [#15](../issues/15)
 
 ### Initiating actor
 Mentor/mentee/member of the working group
