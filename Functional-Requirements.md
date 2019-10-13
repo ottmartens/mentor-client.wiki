@@ -10,7 +10,11 @@ List of our Functional requirements, that we use.
 
 2.	Mentors and mentees should first have to fill out their profile before being allowed to join mentor groups.
 
+[UC-2](https://github.com/ottmartens/mentor-client/wiki/UC-2)
+
 3.	Mentors' and mentees' profiles should be reviewed by the working group to confirm the accounts ownership.
+
+[UC-3](https://github.com/ottmartens/mentor-client/wiki/UC-3)
 
 4.	The system shall lead all actors through the registration process and show them what they must do next.
 
