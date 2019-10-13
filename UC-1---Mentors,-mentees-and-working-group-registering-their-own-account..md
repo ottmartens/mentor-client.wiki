@@ -18,13 +18,21 @@ The system provides an interface for registering an account.
 The data of the registered account is stored in a database and presented to a member of the working group to be validated.
 
 ## Flow of events for main success scenario
+
 Initiating actor opens the main webpage and clicks on the “register” button
+
 Initiating actor is presented with an interface for registering an account
+
 Initiating actor enters their data and clicks the “register” button.
+
 The system stores the account data in the database.
 
 ## Alternative scenario
+
 Initiating actor opens the main webpage and clicks on the “register” button
+
 Initiating actor is presented with an interface for registering an account
+
 Initiating actor enters their data and clicks the “register” button.
+
 The system does not store the account data in the database and the data is lost.
