@@ -1,0 +1,48 @@
+# Users viewing and editing their own profile.
+
+### Related requirements
+-
+
+### Initiating actor
+Mentor/mentee/member of the working group
+
+### Actor’s goal
+To view and edit their own account
+
+### Participating actors
+System
+
+### Preconditions
+The system provides an interface for entering information to the initiating actors’ profile.
+
+There is a profile already registered for the initiating actor.
+
+### Postconditions
+The data of the profile is stored in a database.
+
+### Flow of events for main success scenario
+Initiating actor logs in and goes to their profile.
+
+Initiating actor clicks the “edit profile” button.
+
+Initiating actor is presented with an interface for editing their profile.
+
+Initiating actor enters their data and clicks the “done” button.
+
+The system stores the account data in the database and redirects the user to their profile view, where the data is edited.
+
+### Alternative scenario
+I Flow of events for main success scenario
+
+Initiating actor logs in and goes to their profile.
+
+Initiating actor clicks the “edit profile” button.
+
+Initiating actor is presented with an interface for editing their profile.
+
+Initiating actor enters their data and clicks the “done” button.
+
+The system does not store the account data in the database and redirects the user to their profile view, where the data is 
+not edited.
+
+### [UI screen](https://invis.io/NEUCQWTTK7Q#/386786533_Profile_View)
