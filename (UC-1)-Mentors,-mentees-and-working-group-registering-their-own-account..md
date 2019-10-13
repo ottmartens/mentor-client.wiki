@@ -1,4 +1,3 @@
-#  (UC-1) Mentors, mentees and working group registering their own account.
 
 ## Related requirements
 UC-2, UC-3, UC-4
