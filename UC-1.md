@@ -1,23 +1,25 @@
+# Mentors, mentees and working group registering their own account
 
-## Related requirements
+
+### Related requirements
 UC-2, UC-3, UC-4
 
-## Initiating actor
+### Initiating actor
 Mentor/mentee/member of the working group
 
-## Actor’s goal
+### Actor’s goal
 To register their own account
 
-## Participating actors
+### Participating actors
 System
 
-## Preconditions
+### Preconditions
 The system provides an interface for registering an account.
 
-## Postconditions
+### Postconditions
 The data of the registered account is stored in a database and presented to a member of the working group to be validated.
 
-## Flow of events for main success scenario
+### Flow of events for main success scenario
 
 Initiating actor opens the main webpage and clicks on the “register” button
 
@@ -27,7 +29,7 @@ Initiating actor enters their data and clicks the “register” button.
 
 The system stores the account data in the database.
 
-## Alternative scenario
+### Alternative scenario
 
 Initiating actor opens the main webpage and clicks on the “register” button
 
