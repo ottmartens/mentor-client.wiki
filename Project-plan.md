@@ -41,7 +41,7 @@ The tasks in the second iteration are defined at the proper level of granularity
 
 1st iteration: Define project scope, create plan, assign roles, cd/ci
 
-2nd iteration: create mockups, implement registration and login feature
+2nd iteration: create mockups, implement registration and login feature, joining groups
 
 3rd iteration: create activities and related views
 
