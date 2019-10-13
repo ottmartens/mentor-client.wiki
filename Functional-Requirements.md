@@ -40,8 +40,9 @@ available mentor groups at once.
 [UC-10](https://github.com/ottmartens/mentor-client/wiki/UC-10)
 
 11.	Mentors in a group shall be able to accept mentees' applications to join that mentor group.
+[UC-11](https://github.com/ottmartens/mentor-client/wiki/UC-11)
 
-# Mentor group[UC-11](https://github.com/ottmartens/mentor-client/wiki/UC-11)
+# Mentor group
  activities
 
 12.	The working group shall be able to add new activities
