@@ -46,3 +46,5 @@ Initiating actor is presented with an interface for editing their profile.
 Initiating actor enters their data and clicks the “done” button.
 
 The system does not store the account data in the database and redirects the user to their profile view, where the data is not edited.
+
+### [UI screen](https://invis.io/ZNUCQVY2YA3#/388410025_Edit_Profile_View)
