@@ -6,6 +6,7 @@
 
 ### Related issues
 #13 #14 #15 #7 #8 #11
+[#1](../issues/1)
 
 ### Initiating actor
 Mentor/mentee/member of the working group
