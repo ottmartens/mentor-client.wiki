@@ -2,7 +2,7 @@
 
 
 ### Related requirements
-UC-2, UC-3, UC-4
+[UC-2](https://github.com/ottmartens/mentor-client/wiki/UC-2) | [UC-3](https://github.com/ottmartens/mentor-client/wiki/UC-3) | [UC-4](https://github.com/ottmartens/mentor-client/wiki/UC-4)
 
 ### Initiating actor
 Mentor/mentee/member of the working group
@@ -38,3 +38,5 @@ Initiating actor is presented with an interface for registering an account
 Initiating actor enters their data and clicks the “register” button.
 
 The system does not store the account data in the database and the data is lost.
+
+### [UI screen](https://invis.io/QCUCQT1D34E#/387667721_Register_View)
