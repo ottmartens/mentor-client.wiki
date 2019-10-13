@@ -4,7 +4,7 @@ List of our Functional requirements, that we use.
 
 1.	Mentors, mentees and working group should be able to register their own account.
 
-[UC-1](https://github.com/ottmartens/mentor-client/wiki/UC-1---Mentors,-mentees-and-working-group-registering-their-own-account)
+[UC-1](https://github.com/ottmartens/mentor-client/wiki/UC-1---Mentors,-mentees-and-working-group-registering-their-own-account.)
 
 1.2. Mentors, mentees and working group should have different accounts with different rights and options.
 
