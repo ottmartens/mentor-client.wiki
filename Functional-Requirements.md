@@ -46,8 +46,10 @@ available mentor groups at once.
  activities
 
 12.	The working group shall be able to add new activities
+[UC-12](https://github.com/ottmartens/mentor-client/wiki/UC-12)
 
 13.	Mentors, mentees and members of the working group shall be able to view the list of existing activities.
+[UC-13](https://github.com/ottmartens/mentor-client/wiki/UC-13)
 
 14.	Each mentor group shall have their own page, where they can check on their activities and post pictures
 
@@ -58,18 +60,25 @@ https://imgur.com/Qe9ybck   |   [Issue](https://github.com/ottmartens/mentor-cli
 15.	The mentor group page contains a gallery of pictures uploaded and past activities.
 
 16.	Mentors and mentees in a group shall be able to add pictures of their activities to the group page.
+[UC-14](https://github.com/ottmartens/mentor-client/wiki/UC-14)
 
 17.	Working group shall be able to remove activities from a mentor groups page.
+[UC-15](https://github.com/ottmartens/mentor-client/wiki/UC-15)
 
 18.	Mentors can mark activities done on the list of activities page and mark the participants of a certain activity.
+[UC-16](https://github.com/ottmartens/mentor-client/wiki/UC-16)
 
 19.	Mentors can also add custom activities by themselves, which may not come from the working group.
+[UC-17](https://github.com/ottmartens/mentor-client/wiki/UC-17)
 
 19.2. Working group can add the point sum on custom activities, that they didn't add.
+[UC-18](https://github.com/ottmartens/mentor-client/wiki/UC-18)
 
 20.	The working group shall be able to see a list of the completed activities
+[UC-19](https://github.com/ottmartens/mentor-client/wiki/UC-19)
 
 21.	The working group shall be able to approve or decline the activities completed by mentor groups.
+[UC-20](https://github.com/ottmartens/mentor-client/wiki/UC-20)
 
 # Administrative
 
