@@ -22,21 +22,27 @@ List of our Functional requirements, that we use.
 # Forming mentor groups
 
 6.	A mentor should be able to form a mentor group with another mentor.
+[UC-6](https://github.com/ottmartens/mentor-client/wiki/UC-6)
 
 7.	Mentees should be able to apply to join formed and approved mentor groups when their profile is confirmed.
+[UC-7](https://github.com/ottmartens/mentor-client/wiki/UC-7)
 
 8.	Mentees shall see a list of available mentor groups to join when their profile has been confirmed.
+[UC-8](https://github.com/ottmartens/mentor-client/wiki/UC-8)
 
 https://imgur.com/oXFrNia   |  [Issue](https://github.com/ottmartens/mentor-client/issues/6)
 
 9.	Mentees, when they haven't been approved into a mentor group yet, shall be able to apply to multiple different 
 available mentor groups at once.
+[UC-9](https://github.com/ottmartens/mentor-client/wiki/UC-9)
 
 10.	Mentors in a group shall see a list of mentees who have applied to join that group.
+[UC-10](https://github.com/ottmartens/mentor-client/wiki/UC-10)
 
 11.	Mentors in a group shall be able to accept mentees' applications to join that mentor group.
 
-# Mentor group activities
+# Mentor group[UC-11](https://github.com/ottmartens/mentor-client/wiki/UC-11)
+ activities
 
 12.	The working group shall be able to add new activities
 
