@@ -3,6 +3,8 @@
 ### Related requirements
 [UC-7](https://github.com/ottmartens/mentor-client/wiki/UC-7) | [UC-8](https://github.com/ottmartens/mentor-client/wiki/UC-8) | [UC-9](https://github.com/ottmartens/mentor-client/wiki/UC-9) | [UC-10](https://github.com/ottmartens/mentor-client/wiki/UC-10) | [UC-11](https://github.com/ottmartens/mentor-client/wiki/UC-11)
 
+### Related issues
+[#27](../issues/27) 
 ### Initiating actor
 Mentor 
 
