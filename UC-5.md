@@ -32,7 +32,6 @@ Initiating actor enters their data and clicks the “done” button.
 The system stores the account data in the database and redirects the user to their profile view, where the data is edited.
 
 ### Alternative scenario
-I Flow of events for main success scenario
 
 Initiating actor logs in and goes to their profile.
 
