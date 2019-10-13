@@ -83,7 +83,9 @@ https://imgur.com/Qe9ybck   |   [Issue](https://github.com/ottmartens/mentor-cli
 # Administrative
 
 22.	The working group shall be able to see a list of all mentor groups on their landing page.
+[UC-21](https://github.com/ottmartens/mentor-client/wiki/UC-21)
 
 23.	There shall be 3 different periods of time: formation of mentor groups, mentees joining groups, group activities.
 
 24.	The working group shall be able to modify the dates and durations of the periods in REG 20.
+[UC-22](https://github.com/ottmartens/mentor-client/wiki/UC-22)
