@@ -1,7 +1,7 @@
 # The working group verifies mentees and mentors.
 
 ### Related requirements
-[UI-1](https://github.com/ottmartens/mentor-client/wiki/UI-1) | [UI-2](https://github.com/ottmartens/mentor-client/wiki/UI-2) | [UI-4](https://github.com/ottmartens/mentor-client/wiki/UI-4)
+[UC-1](https://github.com/ottmartens/mentor-client/wiki/UC-1) | [UC-2](https://github.com/ottmartens/mentor-client/wiki/UC-2) | [UC-4](https://github.com/ottmartens/mentor-client/wiki/UC-4)
 
 ### Initiating actor
 A member of the working group
