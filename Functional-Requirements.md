@@ -16,6 +16,7 @@ List of our Functional requirements, that we use.
 4.	The system shall lead all actors through the registration process and show them what they must do next.
 
 5.	After registering, mentors, mentees and members of the working group shall be able to view (and edit) their own profile.
+[UC-3](https://github.com/ottmartens/mentor-client/wiki/UC-3)
 
 # Forming mentor groups
 
