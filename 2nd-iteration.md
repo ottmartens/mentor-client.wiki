@@ -22,10 +22,12 @@ Release notes:
  * [Login](http://167.71.64.237:3000/login) and [registering](http://167.71.64.237:3000/register) supported 
  * Mentor groups view visible [here](http://167.71.64.237:3000/mentor-group-list)
  * Mentor groups can be requested to join, if logged in as a mentee
+
  Known bugs:
-    * No feedback provided for the user whether the actions succeeded.
-    * Views not optimized for desktop use, only mobile
-    * Mentor group details view only accessible after registering as a mentee, not from login
+
+  * No feedback provided for the user whether the actions succeeded.
+  * Mentor group details view only accessible after registering as a mentee, not from login
+  * Views not optimized for desktop use, only mobile
 
 Collaboration infrastructure:
     [Here is a link to our board](https://github.com/ottmartens/mentor-client/projects/1)
