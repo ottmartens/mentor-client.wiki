@@ -40,10 +40,10 @@ The tasks in the second iteration are defined at the proper level of granularity
 
 ## Scope
 
-1st iteration: Define project scope, create plan, assign roles, cd/ci
+1st iteration: Define project scope, create plan, assign roles, implement cd/ci
 
-2nd iteration: create mockups, implement registration and login feature, joining groups
+2nd iteration: Finish deatiled mockups, detailed use cases, implement registration and login feature, joining groups.
 
-3rd iteration: create activities and related views
+3rd iteration: Functionality related to group's activities, User profile view and editing, mentor group forming, enhanced sign up flow, navigation in the apllication, etc. Probably will demo the application to early testers.
 
-4th iteration: add the point system, polish up the app
+4th iteration: Activities point system and scoring, the functionality of the administrative users, incorporating the suggestions of the early testers, polishing all areas of the project.
