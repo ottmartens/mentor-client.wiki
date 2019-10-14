@@ -17,6 +17,9 @@ Core functionality flow:
  4. Click on a mentor group to view it's details
  5. See the detailed information about a mentor group
  6. Click the apply button to request joining it
+ 7. Refresh the page and you can now see the request(the user has no name or profile picture yet cause we have not implemented profile info)
+ 8. Accept or reject the request
+ 9. If you accept the request, after refreshing the page you can see yourself as a accepted mentee
 
 Release notes:
  * [Login](http://167.71.64.237:3000/login) and [registering](http://167.71.64.237:3000/register) supported 
@@ -26,8 +29,9 @@ Release notes:
  Known bugs:
 
   * No feedback provided for the user whether the actions succeeded.
-  * Mentor group details view only accessible after registering as a mentee, not from login
+  * Mentor group details view only accessible after registering as a mentee
   * Views not optimized for desktop use, only mobile
+  * MentorgroupView returns a null error when there are no accepted mentees in the group
 
 Collaboration infrastructure:
     [Here is a link to our board](https://github.com/ottmartens/mentor-client/projects/1)
