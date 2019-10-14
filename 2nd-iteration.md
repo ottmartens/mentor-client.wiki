@@ -17,3 +17,4 @@ Release notes:
  Known bugs:
     * No feedback provided for the user whether the actions succeeded.
     * Views not optimized for desktop use, only mobile
+    * Mentor group details view only accessible after registering as a mentee, not from login
