@@ -25,6 +25,8 @@ Release notes:
  * [Login](http://167.71.64.237:3000/login) and [registering](http://167.71.64.237:3000/register) supported 
  * Mentor groups view visible [here](http://167.71.64.237:3000/mentor-group-list)
  * Mentor groups can be requested to join, if logged in as a mentee
+ * Mentor groups can see join requests
+ * Mentors can accept or reject requests(at the moment anyone can do it)
 
  Known bugs:
 
