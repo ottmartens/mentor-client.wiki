@@ -18,3 +18,6 @@ Release notes:
     * No feedback provided for the user whether the actions succeeded.
     * Views not optimized for desktop use, only mobile
     * Mentor group details view only accessible after registering as a mentee, not from login
+
+Collaboration infrastructure:
+    [Here is a link to our board](https://github.com/ottmartens/mentor-client/projects/1)
