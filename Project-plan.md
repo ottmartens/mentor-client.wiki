@@ -52,4 +52,4 @@ Relevant user stories: [UC-5](https://github.com/ottmartens/mentor-client/wiki/U
 4th iteration: Activities point system and scoring, the functionality of the administrative users, incorporating the suggestions of the early testers, polishing all areas of the project.
 
 Relevant user stories: [UC-12](https://github.com/ottmartens/mentor-client/wiki/UC-12) [UC-13](https://github.com/ottmartens/mentor-client/wiki/UC-13) [UC-14](https://github.com/ottmartens/mentor-client/wiki/UC-14) [UC-15](https://github.com/ottmartens/mentor-client/wiki/UC-15) [UC-17](https://github.com/ottmartens/mentor-client/wiki/UC-17)
-[UC-18](https://github.com/ottmartens/mentor-client/wiki/UC-18)
+[UC-18](https://github.com/ottmartens/mentor-client/wiki/UC-18) [UC-19](https://github.com/ottmartens/mentor-client/wiki/UC-19) [UC-20](https://github.com/ottmartens/mentor-client/wiki/UC-20) [UC-21](https://github.com/ottmartens/mentor-client/wiki/UC-21)
