@@ -45,5 +45,7 @@ The tasks in the second iteration are defined at the proper level of granularity
 2nd iteration: Finish deatiled mockups, detailed use cases, implement registration and login feature, joining groups.
 
 3rd iteration: Functionality related to group's activities, User profile view and editing, mentor group forming, enhanced sign up flow, navigation in the apllication, etc. Probably will demo the application to early testers.
+Relevant user stories: [UC-5](https://github.com/ottmartens/mentor-client/wiki/UC-5)
+ [UC-6](https://github.com/ottmartens/mentor-client/wiki/UC-6) [UC-7](https://github.com/ottmartens/mentor-client/wiki/UC-7) [UC-8](https://github.com/ottmartens/mentor-client/wiki/UC-8) [UC-9](https://github.com/ottmartens/mentor-client/wiki/UC-9) [UC-10](https://github.com/ottmartens/mentor-client/wiki/UC-10) [UC-11](https://github.com/ottmartens/mentor-client/wiki/UC-11)
 
 4th iteration: Activities point system and scoring, the functionality of the administrative users, incorporating the suggestions of the early testers, polishing all areas of the project.
