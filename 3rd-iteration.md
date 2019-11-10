@@ -7,6 +7,7 @@
 * profile view and  picture upload
 * gradient background
 * field validators to all inputs
+* edit mentorgroup info
 
 ### Fixed
 * Mentorgroup view has better visuals
