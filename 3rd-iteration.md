@@ -6,7 +6,7 @@ We have finalized our core use case (All scenarios leading up to a completion of
 
 ### Added
 * Authentication with session management
-* Navigation with menu
+* Role-specific navigation with navbar component
 * User profile view with profile editing, profile picture upload
 * Visual improvements (in layout, loader component, gradient background, etc)
 * Field validators to all inputs
@@ -19,7 +19,7 @@ We have finalized our core use case (All scenarios leading up to a completion of
 * All users have a default avatar now
 
 ### Known bugs
-* Everyone sees group joining requests
+* Mobile layout is broken
 
 ***
 
