@@ -1,5 +1,8 @@
-## Release notes
 We have finalized our core use case (All scenarios leading up to a completion of a mentor group)
+
+***
+
+## Release notes
 
 ### Added
 * Authentication with session management
@@ -17,5 +20,14 @@ We have finalized our core use case (All scenarios leading up to a completion of
 
 ### Known bugs
 * Everyone sees group joining requests
+
+***
+
+
+**Automated tests** are running and can be seen in our **Contiuous Integration** environment [here](http://167.71.64.237:8080/blue/organizations/jenkins/mentor-server/activity)`
+
+Our **requirements** can be seen [here](https://github.com/ottmartens/mentor-client/wiki/Functional-Requirements) and [here](https://github.com/ottmartens/mentor-client/wiki/Non-Functional-Requirements)
+
+Our **scope** is detailed [here](https://github.com/ottmartens/mentor-client/wiki/Project-plan,-Scope)
 
 
