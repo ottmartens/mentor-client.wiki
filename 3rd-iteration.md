@@ -1,4 +1,5 @@
 ## Release notes
+We have finalized our core use case (All scenarios leading up to a completion of a mentor group)
 
 ### Added
 * Authentication with session management
