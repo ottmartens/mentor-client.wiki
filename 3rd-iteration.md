@@ -17,6 +17,7 @@ We have finalized our core use case (All scenarios leading up to a completion of
 * Mentorgroup view has better visuals
 * Mentorgroup list view now displays users without an avatar
 * All users have a default avatar now
+* Views are not optimized for desktop aswell
 
 ### Known bugs
 * When profile is updated, the navbar user info does not automatically update without refreshing
