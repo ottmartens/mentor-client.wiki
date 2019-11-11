@@ -19,8 +19,9 @@ We have finalized our core use case (All scenarios leading up to a completion of
 * All users have a default avatar now
 
 ### Known bugs
-* Mobile layout is broken
-
+* When profile is updated, the navbar user info does not automatically update without refreshing
+* After uploading the image you need to refresh the page to see the new image
+* You can see views that you are not suppouse to see(mentors see finding co-mentor view after having found a mentor etc)
 ***
 
 
