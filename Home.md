@@ -12,4 +12,7 @@ This is the project for our university course: "Software project".
 #### [Desktop mockup](https://projects.invisionapp.com/d/main#/projects/prototypes/18620795)
 
 
+#### [Peer review to the project  _Electric Vehicle Simulator_](https://docs.google.com/document/d/1TwpTo2H51zhu80F4iJZiI8leCe2ipEA3UWaX8FiRE-o/edit?usp=sharing)
+
+
 [About this project](https://github.com/ottmartens/mentor-client/wiki/About-our-app)
