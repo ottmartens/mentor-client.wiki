@@ -12,4 +12,4 @@
 * Minu mentorgrupp võiks olla esimene
 * Grupi puhul võiks näidata kes ja kui palmju on grupis liikmeid
 * Mingisugune TOP või leaderboard võiks olla.
-* Mentee võiks saada välja pakkuda tegevusi, mida grupiga teha
+* Mentee võiks saada mentorite välja pakkuda tegevusi, mida grupiga teha
