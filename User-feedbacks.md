@@ -13,3 +13,6 @@
 * Grupi puhul võiks näidata kes ja kui palmju on grupis liikmeid
 * Mingisugune TOP või leaderboard võiks olla.
 * Mentee võiks saada mentorite välja pakkuda tegevusi, mida grupiga teha
+* Mentorina tahaksin näha menteede emaile, mingid lihtsalt listi menteede kontaktinfost
+
+
