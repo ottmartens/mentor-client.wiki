@@ -1,6 +1,6 @@
 
 
-### 1 Kasutaja
+### 1. Kasutaja
 
 * Saabunud requesti võiks kuskil näha notificationiga vms
 * Profiili täitmise peale võiks jõuda kuskile 'main page'ile'
@@ -15,4 +15,35 @@
 * Mentee võiks saada mentorite välja pakkuda tegevusi, mida grupiga teha
 * Mentorina tahaksin näha menteede emaile, mingid lihtsalt listi menteede kontaktinfost
 
+### 2. Kasutaja
 
+2. kasutaja rõhus sellele, et rakendust oleks võimalikult mugav kasutada.
+
+* Grupile võiks saada pildi panna. 
+* Tegevuste lisamine võiks võtta vähem efforti (kuidagi)
+* Lisa tegevuse juures võiks tipus olla kõige sagedasemad tegevused
+* Admin saab eemaldada template activity selles vaates.
+* Välja logimine üles navbari 
+* Admin näeb teist gruppi vaadates kõiki tegevusi(mitte ainult kinnitatud) 
+* Grupi listis võiks saada otsida grupinime/ liikmenime järgi
+* Võiks olla kasutajate nimekiri.
+* (Boonus) Statistika leht.
+
+### 3.Kasutaja
+
+* Kaasmentor <-  peaks olema väikse tähega leia kaasmentor vaates. 
+* Lisa tegevus vaates lause vaja ümbersõnastada
+* Datepicker <- tegevuse lõpetamine vajab kolme vajutust.
+* Pilt on kohustuslik tegevuse lõpetamisel. Selle mittelisamisel ei anna veateadet.
+* Lihtne ja loogiline, polnud segadusttekitav.
+* Võiks kirjas olla, et väli on kohustuslik
+* UI pool on standartne(nagu võiks olla).
+* Väiksed vead, mis tulid testides välja, aga üleüldiselt on väga hea.
+* Pingerida!
+* 
+
+### Oma ideed
+
+* Grupi eelvaates kogu punktisumma, grupi liikmete arv. 
+* Gruppide sorteerimine kogu punktide arvu järgi.
+* Keelevahetuse nupp, salasõna muutmise funktsionaalsus
