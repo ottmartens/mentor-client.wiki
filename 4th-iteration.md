@@ -1,5 +1,7 @@
 
-* Automated tests
+### Automated test
+There are automated tests running during deploys, which can be seen in our CI server. There are end-to-end API tests in the backend, plus some smaller unit tests, and front-end components tests.
+
 * Continuous Integration
 * Internal acceptance testing
 * Non-functional requirements verification
