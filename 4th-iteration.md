@@ -1,5 +1,5 @@
 
-*Automated tests
+* Automated tests
 * Continuous Integration
 * Internal acceptance testing
 * Non-functional requirements verification
