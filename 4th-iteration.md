@@ -1,3 +1,33 @@
+## Release notes
+
+### Added
+
+All functionality related to activites
+
+* Mentors can now add completed activities to their mentorgroup
+* Mentors can either select from predetermined activities made by working group or make a custom one
+* Working group can determine the amount of points each activity gives
+* Working group can grade and either accept or reject completed activities
+* All groups activities are now shown on their group page, also shows if the activity needs verifing, is verified or is rejected.
+* You can see the activities that other groups have completed and are verified on their group's page.
+
+* Users can now delete their account
+* Registration now requires confirming your password
+* Remade some profile info fields
+* Working group can now verify users and modify whether registration is open for mentees and mentors
+* Clicking on mentor's picture on the mentorgroup view now takes you to their profile page.
+* Added language selection to your user view(supported languages are English and Estonian).
+
+### Fixed
+
+* Users seeing options in their navbar that they are not supposed to see
+* Uploading an image now immediately updates the page
+* Updating user info now automatically updates navbar info
+
+### Known bugs
+
+* Users can take part in the mentor program before their account has been verified
+
 
 ### Continuous Integration
 Our CI is running [here](http://167.71.64.237:8080/blue/pipelines)
@@ -63,10 +93,6 @@ Known bugs: Mentees and mentors can make groups and join groups before their acc
 
 ### Non-functional requirements verification
 We conducted usability testing with five end users and gathered their feedback [here](https://github.com/ottmartens/mentor-client/wiki/User-feedbacks) _**VAJA FORMATIDA, ÜLE VAADATA, TEHNILISED BUGID VÄLJA, NATUKE KIRJELDAVAT JUTTU ET MIDA SEE INIMENE ÜLDISELT RÄÄKIS!**_
-
-
-### Release notes
-_**TEHA!**_
 
 ### Response to the peer-review.
 [Our response to the peer-review](https://github.com/ottmartens/mentor-client/wiki/Peer-review-response)
