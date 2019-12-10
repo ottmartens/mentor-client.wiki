@@ -89,22 +89,32 @@ PS: I know some of these were already known bugs just wrote it down.
 Acceptance test:
 
 UC1: Works
+
 UC1.2: Works as far as I can tell from my testing
+
 UC2: Works as far as I can tell from my testing
+
 UC3: Doesn’t work as far as I can tell from my testing
+
 UC4: Semi-works after registering it redirects to profile page but from there there aren’t any confirmations or guides
+
 UC5: Works
+
 UC6: Works
+
 UC7: Works
+
 UC8: Works
+
 UC9: Works
+
 UC10: Works
+
 UC11: Works
+
 UC12-21: Not able to access activities page
+
 UC22-23: No admin privileges
-
-
-
 
 
 
