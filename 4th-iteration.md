@@ -36,8 +36,8 @@ Our CI is running [here](http://167.71.64.237:8080/blue/pipelines)
 
 ### Automated tests
 There are automated tests running during deploys, which can be seen in our CI server. There are [end-to-end API tests and unit tests](https://github.com/ottmartens/mentor-server/tree/master/test), plus [front-end component render tests](https://github.com/ottmartens/mentor-client/tree/master/src/__tests__).
-* [Back end tests in a CI run](asd)_**Vaja lisada**_
-* [Front end tests in a CI run](asd)_**Vaja lisada**_
+* [Back end tests in a CI run](asd)
+* [Front end tests in a CI run](asd)
 
 ### Internal acceptance testing
 
