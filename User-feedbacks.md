@@ -54,10 +54,10 @@ peale sisse-välja logimist tekkis alles "minu mentorgrupp" ja "tegevused" menü
 
 ### 5. Kasutaja (Mentee)
 
-*Meeldis, et pildiga ei pea ta ise tegelema vaid see muutub "iseenesest ruudukujuliseks"
-*Teiste profiilide vaatamise ei tööta, proovis ka telefonis, seal samuti ei tööta. Unknown bug. Teistel kasutajatel teiste profiilide vaatamine töötab
-*Mobiilses vaates esilehel logo asemel alt, ei leita pilti üles
-*Ebamugav välja logida menüüst
+* Meeldis, et pildiga ei pea ta ise tegelema vaid see muutub "iseenesest ruudukujuliseks"
+* Teiste profiilide vaatamise ei tööta, proovis ka telefonis, seal samuti ei tööta. Unknown bug. Teistel kasutajatel teiste profiilide vaatamine töötab
+* Mobiilses vaates esilehel logo asemel alt, ei leita pilti üles
+* Ebamugav välja logida menüüst
 
 ### Oma ideed
 
