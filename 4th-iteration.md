@@ -36,7 +36,7 @@ Our CI is running [here](http://167.71.64.237:8080/blue/organizations/jenkins/me
 
 ### Automated tests
 There are automated tests running during deploys, which can be seen in our CI server. There are [end-to-end API tests and unit tests](https://github.com/ottmartens/mentor-server/tree/master/test), plus [front-end component render tests](https://github.com/ottmartens/mentor-client/tree/master/src/__tests__).
-* [Example test run in our CI server](http://167.71.64.237:8080/blue/organizations/jenkins/mentor-server/detail/master/158/pipeline/17)
+* [Example test run in our CI server](http://167.71.64.237:8080/blue/organizations/jenkins/mentor-server/detail/master/159/pipeline/17)
 
 ### Internal acceptance testing
 
