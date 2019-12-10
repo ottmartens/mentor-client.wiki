@@ -42,6 +42,16 @@
 * Pingerida!
 * 
 
+### 4. Kasutaja (Mentee)
+
+* kasutaja profiili täites peaks näiteks kinnitamise nupp olema disabled kuniks mingi kohustuslik field on täitmata või siis peaks olema need kuidagi ära märgitud
+* eventite peale klikkides ütleb, et aeg grupp leida -> bug
+* kuidagi tühi, suur leht ja ainult keskel on midagi
+* navbari menüü ikoon liiga kaugel äärest
+* enne välja-sisse logimist menüü otseselt ei laienenud, seal oli ikka "kõik grupid" ja "logi välja" ning mainpage oli justkui "my profile", mis oli veider
+peale sisse-välja logimist tekkis alles "minu mentorgrupp" ja "tegevused" menüüsse (kui kasutaja on sisse logitud hetkel mil ta gruppi vastu võetakse siis nav ei muutu)
+* aga muidu tore leht
+
 ### Oma ideed
 
 * Grupi eelvaates kogu punktisumma, grupi liikmete arv. 
