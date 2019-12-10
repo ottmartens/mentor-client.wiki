@@ -20,30 +20,38 @@ Registering an account, no password confirmation ( i have butterfingers i would 
 Password confirmation added
 
 Lets me enter a .txt file as my profile picture. 
+
 **Profile Picture can only be an image file**
 
 My "eriala" can be anything
+
 **The "eriala" field had been made into a dropdown option**
 
 My "õppeaasta" can be anything
+
 **The "õppeaasta" field has been made into a dropdown option**
 
 My name can have other characters that aren’t letters for example “-”
+
 **The names can still include other characters, we didn't think it's that big of an issue**
 
 After those things are done none of the other views work and it redirects me back to “minu profiil” it also lets me log out
+
 **Now it redirects to an informational view where it tells the user to join a group, after which it redirects the user to the "all groups" view**
 
 Then i log in and i see the groups none of which i can join :(
+
 **Groups are joinable**
 
 Edit: So when i click join group maybe have a popup which says request sent or something so i know that it’s not a bug
 Success notations added, button is disabled when the request is sent
 
 “Minu mentorgrupp” view just has infinite loading time at this point
+
 **"Minu mentorgrupp" view is fixed**
 
 “Tegevused” doesn’t load
+
 **"Tegevused" view has been added and is working just fine**
 
 Fix: Add a bunch of if sentences to fix image , maybe “õppeaasta” as calendar field and “eriala” as a list to choose from
