@@ -44,7 +44,7 @@
 
 ### 4. Kasutaja (Mentee)
 
-* kasutaja profiili täites peaks näiteks kinnitamise nupp olema disabled kuniks mingi kohustuslik field on täitmata või siis peaks olema need kuidagi ära märgitud
+* kasutaja profiili täites peaks näiteks kinnitamise nupp olema disabled kuniks mingi kohustuslik field on täitmata või siis peaks olema need kuidagi ära märgitud, muidu ei pruugi kasutaja aru saada, millised väljad on kohustuslikud ja katsetab ilmaasjata korduvalt pooliku formi kinnitamist.
 * eventite peale klikkides ütleb, et aeg grupp leida -> bug
 * kuidagi tühi, suur leht ja ainult keskel on midagi
 * navbari menüü ikoon liiga kaugel äärest
@@ -58,6 +58,8 @@ peale sisse-välja logimist tekkis alles "minu mentorgrupp" ja "tegevused" menü
 * Teiste profiilide vaatamise ei tööta, proovis ka telefonis, seal samuti ei tööta. Unknown bug. Teistel kasutajatel teiste profiilide vaatamine töötab
 * Mobiilses vaates esilehel logo asemel alt, ei leita pilti üles
 * Ebamugav välja logida menüüst
+* Tegevuse juures on kuupäevast raske aru saada kuna see on imelikus formaadis
+* Tegevust kirjeldava lehe nime, grupi ja kuupäeva koht saaks parem välja näha
 
 ### Oma ideed
 
