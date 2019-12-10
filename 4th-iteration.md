@@ -9,11 +9,11 @@ There are automated tests running during deploys, which can be seen in our CI se
 
 ### Internal acceptance testing
 
+In addition to automated tests, before release we conducted a manual testing session as well, where we tested each Use Case individually and separately from each to confirm if it is covered.
+
 We tested every single use case. Here are the results:
 
-In addition to automated tests, before release we conducted a manual testing session as well, where we tested each Use Case individually and separately from each to confirm if it is covered. Here are the results:
-
-UC 1: Mentees and mentors can register their accounts absolutely fine, registering for working group or admins is not available; admin account creation doesn't go through the app but through the back-end.
+[UC-1](https://github.com/ottmartens/mentor-client/wiki/UC-1): Mentees and mentors can register their accounts absolutely fine, registering for working group or admins is not available; admin account creation doesn't go through the app but through the back-end.
 
 UC 2: Mentees and mentors have to fill out their profiles, before they are allowed to either create or join mentor-groups. Working as intended.
 
