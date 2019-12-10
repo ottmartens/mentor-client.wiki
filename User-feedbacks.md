@@ -53,9 +53,3 @@
 * Mobiilses vaates esilehel logo asemel alt, ei leita pilti üles, leht väljanägemise poolest seetõttu kehva, aga funktsionaalsus töötab.
 * Ebamugav välja logida menüüst, võiks selle navbarile üles kusagile tõsta.
 * Menteele võiks anda võimaluse tegevuste juurde pilte lisada.
-
-### Oma ideed
-
-* Grupi eelvaates võiks olla kogu punktisumma ning grupi liikmete arv. 
-* Gruppide sorteerimine võiks toimuda kogu punktide arvu järgi.
-* Lisada võiks keelevahetuse nupu ja salasõna muutmise funktsionaalsuse.
