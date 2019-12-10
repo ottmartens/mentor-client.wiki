@@ -59,6 +59,8 @@ We tested every single use case. Here are the results:
 
 [UC-24](https://github.com/ottmartens/mentor-client/wiki/UC-24): Working group can modify whether mentees or mentors can register.
 
+Known bugs: Mentees and mentors can make groups and join groups before their accounts are verified.
+
 ### Non-functional requirements verification
 We conducted usability testing with five end users and gathered their feedback [here](https://github.com/ottmartens/mentor-client/wiki/User-feedbacks) _**VAJA FORMATIDA, ÜLE VAADATA, TEHNILISED BUGID VÄLJA, NATUKE KIRJELDAVAT JUTTU ET MIDA SEE INIMENE ÜLDISELT RÄÄKIS!**_
 
