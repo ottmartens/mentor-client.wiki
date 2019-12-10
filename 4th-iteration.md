@@ -11,6 +11,7 @@ All functionality related to activites
 * All groups activities are now shown on their group page, also shows if the activity needs verifing, is verified or is rejected.
 * You can see the activities that other groups have completed and are verified on their group's page.
 
+---------------
 
 * Users can now delete their account
 * Registration now requires confirming your password
