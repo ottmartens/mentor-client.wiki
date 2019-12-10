@@ -88,5 +88,5 @@ https://imgur.com/Qe9ybck   |   [Issue](https://github.com/ottmartens/mentor-cli
 
 23.	There shall be 3 different periods of time: formation of mentor groups, mentees joining groups, group activities.
 
-24.	The working group shall be able to modify the dates and durations of the periods in REG 20.
+24.	The working group shall be able to modify the durations of the periods mentioned in 23.
 [UC-23](https://github.com/ottmartens/mentor-client/wiki/UC-23)
