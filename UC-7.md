@@ -4,7 +4,7 @@
 [UC-6](https://github.com/ottmartens/mentor-client/wiki/UC-6) | [UC-8](https://github.com/ottmartens/mentor-client/wiki/UC-8) | [UC-9](https://github.com/ottmartens/mentor-client/wiki/UC-9) | [UC-10](https://github.com/ottmartens/mentor-client/wiki/UC-10) | [UC-11](https://github.com/ottmartens/mentor-client/wiki/UC-11)
 
 ### Related issues
-[#26](../issues/26) 
+[#26](../issues/26) [#29](../issues/29) [#105](../issues/105) [#109](../issues/209) 
 
 ### Initiating actor
 Mentee 
