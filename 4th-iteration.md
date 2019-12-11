@@ -30,6 +30,30 @@ All functionality related to activites
 
 * Users can take part in the mentor program before their account has been verified
 
+### Testing the functionality
+
+As a mentor you can:
+* Register as a mentor
+* Fill out your profile
+* !!If the testing is done alone, you may need to register another mentor account
+* Send a join request through the find co-mentor button on the sidebar.
+* Make a mentorgroup by accepting the request with the second mentor.
+* Fill out your group's info.
+* Invite a registered mentee
+* Start adding activities through the activities on the sidebar.
+* Select an activity that already exists or add a new custom one.
+* Fill out the required fields and add a picture to complete the activity.
+* See the newly completed activity on your groups page(initially it is completed, but unverified)
+* Admin can verify your activity(marked by a green checkmark before it), or deny the activity(marked by a red x mark before it) and give a reason why it was denied.
+
+As a mentee you can:
+* Register as a mentee
+* Fill out your profile
+* Look for the mentorgroup that was just made
+* Apply to join the group
+* Wait for one of the mentors to accept you to the group
+* Join the group and see your activities(probably in the beginning your group doesn't have any activities so wait for a mentor to add some)
+
 
 ### Continuous Integration
 Our CI is running [here](http://167.71.64.237:8080/blue/organizations/jenkins/mentor-server/activity)
