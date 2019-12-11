@@ -4,6 +4,7 @@
 [UC-1](https://github.com/ottmartens/mentor-client/wiki/UC-1) | [UC-2](https://github.com/ottmartens/mentor-client/wiki/UC-2) | [UC-3](https://github.com/ottmartens/mentor-client/wiki/UC-3) | [UC-4](https://github.com/ottmartens/mentor-client/wiki/UC-4)
 
 ### Related issues
+[#35](../issues/35) [#40](../issues/40) [#54](../issues/54) [#68](../issues/68) [#69](../issues/69) [#84](../issues/84) [#88](../issues/88)
 
 ### Initiating actor
 Mentor/mentee/member of the working group
