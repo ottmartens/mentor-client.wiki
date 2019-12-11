@@ -127,3 +127,6 @@ We conducted usability testing with five end users and gathered their feedback [
 ### Collaboration infrastructure
 [Front end repo](https://github.com/ottmartens/mentor-client)
 [Back end repo](https://github.com/ottmartens/mentor-server)
+
+### Meetings
+[Meetings with the client](https://github.com/ottmartens/mentor-client/wiki/Meetings)
