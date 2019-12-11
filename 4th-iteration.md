@@ -30,6 +30,8 @@ All functionality related to activites
 
 * Users can take part in the mentor program before their account has been verified
 
+---------------------
+
 ### Testing the functionality
 
 As a mentor you can:
