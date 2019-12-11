@@ -3,6 +3,9 @@
 ### Related requirements
 [UC-1](https://github.com/ottmartens/mentor-client/wiki/UC-1) | [UC-2](https://github.com/ottmartens/mentor-client/wiki/UC-2) | [UC-3](https://github.com/ottmartens/mentor-client/wiki/UC-3) | [UC-5](https://github.com/ottmartens/mentor-client/wiki/UC-5)
 
+### Related issues
+[#74](../issues/74)
+
 ### Initiating actor
 Mentor/mentee/member of the working group
 
