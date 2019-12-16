@@ -36,8 +36,8 @@ All functionality related to activites
 
 As a mentor you can:
 * Register as a mentor
-* Fill out your profile
-* !!If the testing is done alone, you may need to register another mentor account
+* Fill out your profile (including the picture. all registered users must go through this step!)
+* If the testing is done alone, you may need to register another mentor account
 * Send a join request through the find co-mentor button on the sidebar.
 * Make a mentorgroup by accepting the request with the second mentor.
 * Fill out your group's info.
